@@ -123,7 +123,7 @@
   <a href="https://www.linkedin.com/in/neerajsawant-in/" title="LinkedIn">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://x.com/" title="X">
+  <a href="https://x.com/neerajsawant_in" title="X">
     <img src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://instagram.com/neerajsawant.in" title="Instagram">
