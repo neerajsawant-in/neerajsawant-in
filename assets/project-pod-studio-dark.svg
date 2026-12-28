@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160" role="img" xml:space="preserve"><title>POD Studio</title><style></style>
-<g transform="translate(0 5)">
-<rect x="0.5" y="0.5" width="399" height="149" rx="10" fill="#1a1b26" stroke="#343a55"/>
-<text x="22" y="40" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#7aa2f7" >POD Studio</text>
-<text x="22" y="69" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >Turns an Excel sheet of deliveries into</text>
-<text x="22" y="91" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >Proof of Delivery workbooks</text>
-<text x="22" y="128" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="14" font-weight="400" fill="#8c95bf" >Python</text>
-</g>
-</svg>

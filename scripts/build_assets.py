@@ -3,9 +3,13 @@
 
     python3 scripts/build_assets.py
 
-Standard library only. Edit PROJECTS, LINKS or FOCUS below and run it again.
+Standard library only. Edit LINKS or FOCUS below and run it again.
 Any failed download stops the script before a file is written, so the last
 good images stay in place.
+
+The language chart covers public repositories. Set STATS_TOKEN to a token with
+read access to repository metadata to count private ones too. Only the
+combined percentages are drawn, never repository names.
 """
 import html
 import json
@@ -29,16 +33,6 @@ LINKS = [
     ("x", "X"),
     ("instagram", "Instagram"),
     ("email", "Email"),
-]
-
-# file name, title, up to two description lines, footer
-PROJECTS = [
-    ("blueroute", "Blueroute", ["Website for a truck transport and", "logistics company"], "TypeScript"),
-    ("swatchx", "SwatchX", ["Intelligent framework for classifying", "and managing plastic waste"], "JavaScript, AI service"),
-    ("pod-studio", "POD Studio", ["Turns an Excel sheet of deliveries into", "Proof of Delivery workbooks"], "Python"),
-    ("elocker", "eLocker", ["Secure cloud file storage on AWS with", "end-to-end encryption"], "AWS, CSS"),
-    ("movie-review", "Movie Review App", ["Browse, rate and review films, with cast,", "synopsis and trailers"], "Flutter, Dart"),
-    ("coding-focus", "Coding Focus", ["Chrome extension that blocks distracting", "sites during focus sessions"], "JavaScript"),
 ]
 
 # Build files that Flutter generates, not code anyone wrote.
@@ -119,14 +113,6 @@ def button(label, c):
         text(w / 2, 25.5, label, 15, c["fg"], SANS, 600, 'text-anchor="middle"')])
 
 
-def card(title, lines, footer, c):
-    b = [panel(400, 150, c), text(22, 40, title, 21, c["accent"], SANS, 700)]
-    b += [text(22, 69 + 22 * i, line, 16, c["fg"]) for i, line in enumerate(lines)]
-    b.append(text(22, 128, footer, 14, c["muted"], MONO))
-    # The extra height keeps a gap between cards when they stack on a phone.
-    return svg(400, 160, title, ['<g transform="translate(0 5)">', *b, "</g>"])
-
-
 def activity(days, c):
     counts = [n for _, n, _ in days]
     longest = run = 0
@@ -164,9 +150,9 @@ def activity(days, c):
     return svg(840, 264, "GitHub activity: " + ", ".join(f"{v} {l}" for v, l in stats), b)
 
 
-def languages(shares, c):
+def languages(shares, scope, c):
     h = 62 + 30 * len(shares)
-    b = [panel(840, h, c), text(28, 36, "Share of code in my public repositories", 16, c["muted"])]
+    b = [panel(840, h, c), text(28, 36, f"Share of code in my {scope} repositories", 16, c["muted"])]
     top = shares[0][1]
     for i, (name, share) in enumerate(shares):
         y = 56 + i * 30
@@ -179,7 +165,7 @@ def languages(shares, c):
 
 def fetch(url):
     headers = {"User-Agent": "profile-readme-assets"}
-    token = os.environ.get("GITHUB_TOKEN")
+    token = os.environ.get("STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if token and url.startswith("https://api.github.com/"):
         headers["Authorization"] = f"Bearer {token}"
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
@@ -204,7 +190,17 @@ def load_days():
 
 
 def load_languages(limit=6):
-    repos = json.loads(fetch(f"https://api.github.com/users/{USER}/repos?per_page=100"))
+    if os.environ.get("STATS_TOKEN"):
+        listing = "https://api.github.com/user/repos?affiliation=owner&per_page=100"
+    else:
+        listing = f"https://api.github.com/users/{USER}/repos?per_page=100"
+    repos = []
+    for page in range(1, 100):
+        batch = json.loads(fetch(f"{listing}&page={page}"))
+        repos += batch
+        if len(batch) < 100:
+            break
+    scope = "public and private" if any(r["private"] for r in repos) else "public"
     urls = [r["languages_url"] for r in repos if not r["fork"] and r["name"] != USER]
     totals = {}
     with ThreadPoolExecutor(8) as pool:
@@ -215,20 +211,18 @@ def load_languages(limit=6):
     if not totals:
         raise SystemExit("No languages found")
     ranked = sorted(totals.items(), key=lambda kv: -kv[1])[:limit]
-    return [(name, size / sum(totals.values())) for name, size in ranked]
+    return [(name, size / sum(totals.values())) for name, size in ranked], scope
 
 
 def main():
-    days, shares = load_days(), load_languages()
+    days, (shares, scope) = load_days(), load_languages()
     files = {}
     for theme, c in THEMES.items():
         files[f"hero-{theme}.svg"] = hero(c)
         files[f"activity-{theme}.svg"] = activity(days, c)
-        files[f"languages-{theme}.svg"] = languages(shares, c)
+        files[f"languages-{theme}.svg"] = languages(shares, scope, c)
         for name, label in LINKS:
             files[f"link-{name}-{theme}.svg"] = button(label, c)
-        for name, title, lines, footer in PROJECTS:
-            files[f"project-{name}-{theme}.svg"] = card(title, lines, footer, c)
     OUT.mkdir(exist_ok=True)
     for name, content in files.items():
         (OUT / name).write_text(content, encoding="utf-8")
