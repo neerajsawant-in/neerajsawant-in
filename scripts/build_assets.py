@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Draw every image used in README.md, in a light and a dark version.
+"""Draw the header and stats images in README.md, in light and dark versions.
 
     python3 scripts/build_assets.py
 
-Standard library only. Edit LINKS or FOCUS below and run it again.
+Standard library only. Edit FOCUS below and run it again.
 Any failed download stops the script before a file is written, so the last
 good images stay in place.
 
@@ -24,16 +24,6 @@ USER = "neerajsawant-in"
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
 FOCUS = ["agentic AI", "web & mobile apps", "cyber security"]
-
-LINKS = [
-    ("portfolio", "Portfolio"),
-    ("resume", "Resume"),
-    ("linkedin", "LinkedIn"),
-    ("leetcode", "LeetCode"),
-    ("x", "X"),
-    ("instagram", "Instagram"),
-    ("email", "Email"),
-]
 
 # Build files that Flutter generates, not code anyone wrote.
 IGNORED_LANGUAGES = {"CMake"}
@@ -104,13 +94,6 @@ def hero(c):
              + "".join(f".f{i}{{animation-delay:{i * 3.5}s}}" for i in range(len(FOCUS)))
              + ".cursor{animation:blink 1.2s steps(1) infinite}}")
     return svg(w, h, "Neeraj Sawant, Software Development Engineer, Mumbai, India", b, style)
-
-
-def button(label, c):
-    w = 36 + round(sum(4.6 if ch in "fijlrtI" else 9.3 for ch in label))
-    return svg(w, 40, label, [
-        f'<rect x="0.5" y="0.5" width="{w - 1}" height="39" rx="8" fill="{c["bar"]}" stroke="{c["line"]}"/>',
-        text(w / 2, 25.5, label, 15, c["fg"], SANS, 600, 'text-anchor="middle"')])
 
 
 def activity(days, c):
@@ -221,8 +204,6 @@ def main():
         files[f"hero-{theme}.svg"] = hero(c)
         files[f"activity-{theme}.svg"] = activity(days, c)
         files[f"languages-{theme}.svg"] = languages(shares, scope, c)
-        for name, label in LINKS:
-            files[f"link-{name}-{theme}.svg"] = button(label, c)
     OUT.mkdir(exist_ok=True)
     for name, content in files.items():
         (OUT / name).write_text(content, encoding="utf-8")

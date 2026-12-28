@@ -2,13 +2,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Neeraj Sawant, Software Development Engineer in Mumbai, India" width="100%"></picture>
 
-<a href="https://neerajsawant.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio"></picture></a>
-<a href="https://neerajsawant.vercel.app/resume"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img src="assets/link-resume-light.svg" alt="Resume"></picture></a>
-<a href="https://www.linkedin.com/in/neerajsawant-in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
-<a href="https://leetcode.com/u/neerajsawant-in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-leetcode-dark.svg"><img src="assets/link-leetcode-light.svg" alt="LeetCode"></picture></a>
-<a href="https://x.com/neerajsawant_in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" alt="X"></picture></a>
-<a href="https://www.instagram.com/neerajsawant.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" alt="Instagram"></picture></a>
-<a href="mailto:neerajsawant.in@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email"></picture></a>
+<a href="https://neerajsawant.vercel.app"><img src="assets/logo-portfolio.svg" alt="Portfolio" title="Portfolio" width="44"></a>
+<a href="https://neerajsawant.vercel.app/resume"><img src="assets/logo-resume.svg" alt="Resume" title="Resume" width="44"></a>
+<a href="https://www.linkedin.com/in/neerajsawant-in/"><img src="assets/logo-linkedin.svg" alt="LinkedIn" title="LinkedIn" width="44"></a>
+<a href="https://leetcode.com/u/neerajsawant-in/"><img src="assets/logo-leetcode.svg" alt="LeetCode" title="LeetCode" width="44"></a>
+<a href="https://x.com/neerajsawant_in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-x-dark.svg"><img src="assets/logo-x-light.svg" alt="X" title="X" width="44"></picture></a>
+<a href="https://www.instagram.com/neerajsawant.in/"><img src="assets/logo-instagram.svg" alt="Instagram" title="Instagram" width="44"></a>
+<a href="mailto:neerajsawant.in@gmail.com"><img src="assets/logo-email.svg" alt="Email" title="Email" width="44"></a>
 
 </div>
 
