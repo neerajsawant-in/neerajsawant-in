@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="242" viewBox="0 0 840 242" role="img" xml:space="preserve"><title>Languages: Dart 33%, TypeScript 16%, JavaScript 13%, C++ 13%, Python 11%, CSS 8%</title><style></style>
+<rect x="0.5" y="0.5" width="839" height="241" rx="10" fill="#1a1b26" stroke="#343a55"/>
+<text x="28" y="36" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#8c95bf" >Share of code in my public repositories</text>
+<text x="28" y="71" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >Dart</text>
+<rect x="150" y="59" width="560.0" height="14" rx="4" fill="#7aa2f7"/>
+<text x="722.0" y="71" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#c0caf5" >33%</text>
+<text x="28" y="101" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >TypeScript</text>
+<rect x="150" y="89" width="266.1" height="14" rx="4" fill="#7aa2f7"/>
+<text x="428.1" y="101" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#c0caf5" >16%</text>
+<text x="28" y="131" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >JavaScript</text>
+<rect x="150" y="119" width="226.6" height="14" rx="4" fill="#7aa2f7"/>
+<text x="388.6" y="131" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#c0caf5" >13%</text>
+<text x="28" y="161" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >C++</text>
+<rect x="150" y="149" width="223.8" height="14" rx="4" fill="#7aa2f7"/>
+<text x="385.8" y="161" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#c0caf5" >13%</text>
+<text x="28" y="191" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >Python</text>
+<rect x="150" y="179" width="186.5" height="14" rx="4" fill="#7aa2f7"/>
+<text x="348.5" y="191" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#c0caf5" >11%</text>
+<text x="28" y="221" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#c0caf5" >CSS</text>
+<rect x="150" y="209" width="129.0" height="14" rx="4" fill="#7aa2f7"/>
+<text x="291.0" y="221" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#c0caf5" >8%</text>
+</svg>

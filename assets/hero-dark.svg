@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="350" viewBox="0 0 840 350" role="img" xml:space="preserve"><title>Neeraj Sawant, Software Development Engineer, Mumbai, India</title><style>.f{opacity:0}.f0{opacity:1}@media (prefers-reduced-motion:no-preference){@keyframes show{0%{opacity:0}3%,30.3%{opacity:1}33.3%,100%{opacity:0}}@keyframes blink{50%{opacity:0}}.f{opacity:0;animation:show 10.5s infinite both}.f0{animation-delay:0.0s}.f1{animation-delay:3.5s}.f2{animation-delay:7.0s}.cursor{animation:blink 1.2s steps(1) infinite}}</style>
+<rect x="0.5" y="0.5" width="839" height="349" rx="10" fill="#1a1b26" stroke="#343a55"/>
+<path d="M1 40V11a10 10 0 0 1 10-10h818a10 10 0 0 1 10 10v29z" fill="#24283b"/>
+<rect x="20" y="8" width="176" height="33" rx="6" fill="#1a1b26"/>
+<text x="38" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="18" font-weight="400" fill="#c0caf5" >neeraj.lua</text>
+<text x="44" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="18" font-weight="400" fill="#8c95bf" text-anchor="end">1</text>
+<text x="44" y="130" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="18" font-weight="400" fill="#8c95bf" text-anchor="end">2</text>
+<text x="44" y="180" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="18" font-weight="400" fill="#8c95bf" text-anchor="end">3</text>
+<text x="44" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="18" font-weight="400" fill="#8c95bf" text-anchor="end">4</text>
+<text x="44" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="18" font-weight="400" fill="#8c95bf" text-anchor="end">5</text>
+<text x="74" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="20" font-weight="400" fill="#8c95bf" >-- Mumbai, India</text>
+<text x="70" y="158" font-family="-apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,&#x27;Noto Sans&#x27;,Helvetica,Arial,sans-serif" font-size="78" font-weight="700" fill="#c0caf5" >Neeraj Sawant</text>
+<text x="74" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="22" ><tspan fill="#ff9e64">role </tspan><tspan fill="#8c95bf"> = </tspan><tspan fill="#9ece6a">"Software Development Engineer"</tspan></text>
+<text x="74" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="22" class="f f0"><tspan fill="#ff9e64">focus</tspan><tspan fill="#8c95bf"> = </tspan><tspan fill="#9ece6a">"agentic AI"</tspan></text>
+<text x="74" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="22" class="f f1"><tspan fill="#ff9e64">focus</tspan><tspan fill="#8c95bf"> = </tspan><tspan fill="#9ece6a">"web &amp; mobile apps"</tspan></text>
+<text x="74" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="22" class="f f2"><tspan fill="#ff9e64">focus</tspan><tspan fill="#8c95bf"> = </tspan><tspan fill="#9ece6a">"cyber security"</tspan></text>
+<rect x="1" y="292" width="838" height="30" fill="#24283b"/>
+<rect x="1" y="292" width="104" height="30" fill="#7aa2f7"/>
+<text x="53" y="313" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="17" font-weight="700" fill="#1a1b26" text-anchor="middle">NORMAL</text>
+<text x="122" y="313" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="17" font-weight="400" fill="#c0caf5" >main</text>
+<text x="820" y="313" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="17" font-weight="400" fill="#8c95bf" text-anchor="end">i use neovim btw</text>
+<text x="20" y="341" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#x27;Liberation Mono&#x27;,monospace" font-size="17" font-weight="400" fill="#c0caf5" >:</text>
+<rect class="cursor" x="32" y="327" width="10" height="17" fill="#7aa2f7"/>
+</svg>
